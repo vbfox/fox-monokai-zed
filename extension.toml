@@ -1,0 +1,7 @@
+id = "fox-monokai-theme"
+name = "Fox Monokai Theme"
+version = "0.0.1"
+schema_version = 1
+authors = ["Julien Roncaglia <julien@roncaglia.fr>"]
+description = "A Monokai color theme inspired by the One Monokai Theme for Visual Studio Code."
+repository = "https://github.com/vbfox/fox-monokai-zed"
