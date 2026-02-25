@@ -1,7 +1,8 @@
 # Fox Monokai Theme for Zed
 
-A Monokai theme for Zed, inspired by the [One Monokai Theme][onemonokai] for Visual Studio Code.
+A [Monokai][monokaipro] theme for Zed, inspired by the [One Monokai Theme][onemonokai] for Visual Studio Code.
 
+[monokaipro]: https://monokai.pro/
 [onemonokai]: https://github.com/azemoh/vscode-one-monokai
 
 ## Installation
