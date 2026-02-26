@@ -24,6 +24,7 @@
         "modified": "#E2C08D",
         "created": "#72C890",
         "deleted": "#9D4336",
+        "conflict": "#FC9867",
 
         "version_control.added": "#98C379",
         "version_control.deleted": "#E06C75",
@@ -67,34 +68,26 @@
         "editor.active_line.background": "#383E4A",
         "editor.document_highlight.bracket_background": "#5C616A",
         "editor.line_number": "#495162",
+
         "terminal.foreground": "#FCFCFA",
         "terminal.bright_foreground": "#FCFCFA",
-        "terminal.dim_foreground": "#FCFCFA",
         "terminal.background": "#282C34",
         "terminal.ansi.black": "#403E41",
         "terminal.ansi.bright_black": "#727072",
-        "terminal.ansi.dim_black": "#403E41",
         "terminal.ansi.red": "#FF6188",
         "terminal.ansi.bright_red": "#FF6188",
-        "terminal.ansi.dim_red": "#FF6188",
         "terminal.ansi.green": "#A9DC76",
         "terminal.ansi.bright_green": "#A9DC76",
-        "terminal.ansi.dim_green": "#A9DC76",
         "terminal.ansi.yellow": "#FFD866",
         "terminal.ansi.bright_yellow": "#FFD866",
-        "terminal.ansi.dim_yellow": "#FFD866",
         "terminal.ansi.blue": "#FC9867",
         "terminal.ansi.bright_blue": "#FC9867",
-        "terminal.ansi.dim_blue": "#FC9867",
         "terminal.ansi.magenta": "#AB9DF2",
-        "terminal.ansi.bright_magenta": "#AB9DF2",
-        "terminal.ansi.dim_magenta": "#AB9DF2",
+        "terminal.ansi.bright_magenta": "#7e0097",
         "terminal.ansi.cyan": "#78DCE8",
         "terminal.ansi.bright_cyan": "#78DCE8",
-        "terminal.ansi.dim_cyan": "#78DCE8",
         "terminal.ansi.white": "#FCFCFA",
         "terminal.ansi.bright_white": "#FCFCFA",
-        "terminal.ansi.dim_white": "#FCFCFA",
         "players": [
           {
             "cursor": "#F8F8F0",
@@ -186,7 +179,7 @@
           },
           "title.markup": {
             "color": "#E06C75",
-            "font_style": "bold"
+            "font_weight": 700
           },
           "type": {
             "color": "#61AFEF"
